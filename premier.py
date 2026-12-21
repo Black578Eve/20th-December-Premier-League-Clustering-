@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 from sklearn.cluster import KMeans
 
-st.title("Premier League Sunday Clustering")
+st.title(" 🥅Premier League Sunday Clustering 🥅")
 st.write("20 December 2026: Brighton 4-0 Ipswich, Nottingham Forest 2-1 Everton, Sunderland 2-2 Crystal Palace, Arsenal 3-2 Manchester United")
 
 data = {
